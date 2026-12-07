@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "Sideways Shorts",
+  "name": "Rotate Webpage",
   "version": "1.3",
   "description": "Rotate TikTok / Shorts / Reels into a tall phone view so you can turn your laptop sideways.",
   "permissions": ["declarativeNetRequest"],
   "host_permissions": ["*://*.tiktok.com/*", "*://*.youtube.com/*", "*://*.instagram.com/*"],
   "background": { "service_worker": "background.js" },
-  "action": { "default_title": "Sideways Shorts (click to toggle)" },
+  "action": { "default_title": "Rotate Webpage (click to toggle)" },
   "declarative_net_request": {
     "rule_resources": [{ "id": "frames", "enabled": true, "path": "rules.json" }]
   }
