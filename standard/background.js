@@ -1,4 +1,4 @@
-// Each click: normal -> sideways -> other sideways -> upside down -> normal
+// Each click: 0 -> 90 -> 270 -> 0
 const order = [90, -90];
 chrome.action.onClicked.addListener((tab) => {
   const base = chrome.runtime.getURL("rotate.html");
